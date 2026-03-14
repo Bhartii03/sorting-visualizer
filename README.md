@@ -1,16 +1,76 @@
-# React + Vite
+# Sorting Visualizer
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+An interactive web application that visualizes how different sorting algorithms work.
+Built with **React (Vite)**, the project animates sorting operations step-by-step so users can understand algorithm behavior and time complexity.
 
-Currently, two official plugins are available:
+## Live Demo
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Babel](https://babeljs.io/) (or [oxc](https://oxc.rs) when used in [rolldown-vite](https://vite.dev/guide/rolldown)) for Fast Refresh
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/) for Fast Refresh
+View the project online:
+https://Bhartii03.github.io/sorting-visualizer
 
-## React Compiler
+## Features
 
-The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
+* Visualizes multiple sorting algorithms
+* Adjustable animation speed
+* Generate a new random array
+* Highlights comparisons and swaps
+* Displays algorithm time and space complexity
 
-## Expanding the ESLint configuration
+## Algorithms Implemented
 
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and [`typescript-eslint`](https://typescript-eslint.io) in your project.
+* Bubble Sort
+* Selection Sort
+* Insertion Sort
+* Merge Sort
+* Quick Sort
+* Heap Sort
+
+## Tech Stack
+
+* React
+* JavaScript (ES6+)
+* Vite
+* CSS
+
+## How It Works
+
+The application generates a random array and represents each value as a vertical bar.
+When a sorting algorithm is selected and started, the algorithm produces a sequence of steps (compare, swap, overwrite).
+These steps are animated in the UI to show how the algorithm transforms the array into sorted order.
+
+## Installation and Setup
+
+Clone the repository:
+
+git clone https://Bhartii03.github.io/sorting-visualizer.git
+
+Navigate to the project directory:
+
+cd sorting-visualizer
+
+Install dependencies:
+
+npm install
+
+Run the development server:
+
+npm run dev
+
+Build for production:
+
+npm run build
+
+## Project Structure
+
+src/
+
+* algorithm/        → Sorting algorithm implementations
+* control/          → UI controls and visualizer components
+* App.jsx           → Main application logic
+
+## Future Improvements
+
+* Add array size control
+* Add pause/resume functionality
+* Add comparison and swap counters
+* Add more algorithms (Shell Sort, Radix Sort)
